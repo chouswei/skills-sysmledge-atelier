@@ -4,6 +4,17 @@ How a team handles a code repo whose design source of truth is a SysML v2 model 
 
 Agent Skills for Cursor and Claude Code. Each folder holds one skill (`<name>/SKILL.md`). Skills are methods: when to use it, the steps, the checks, and what done looks like.
 
+## Skills (6)
+
+- `sysmledge-atelier-cowork`: where the model, the working notes and the shipped code live; the desk-to-board handoff and the human gates. Start here.
+- `claude-code-handoff-timing`: when and how to hand a job to a headless Claude Code run, and accept it by its RESULT report.
+- `atelier-solo`: one job, one brief row, one run on the agent's standing solo session.
+- `atelier-symphony`: a multi-part job as movements of runs on an Atelier board, with independent boundary and final reviews.
+- `atelier-performer`: the short card a worker run loads to play one part of a symphony.
+- `atelier-claude`: ticket, row and commit rules for any Claude Code run that reads or writes Atelier rows.
+
+The public copies here are a snapshot, refreshed by hand.
+
 ## Products
 
 SysMLEdge and Atelier are two separate products with separate accounts and keys; neither opens the other.
